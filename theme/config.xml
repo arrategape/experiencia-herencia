@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<theme>
+    <name>nebrija</name>
+    <title>Universidad Nebrija</title>
+    <version>20261119.3</version>
+    <compatibility>4.0</compatibility>
+    <author>Charo Fernández (@yalocin) · Georamium</author>
+    <license>Creative Commons BY-SA 4.0</license>
+    <license-url>http://creativecommons.org/licenses/by-sa/4.0/</license-url>
+    <description>Estilo para los materiales docentes de la Universidad Nebrija: rojo y grafito corporativos, titulares con serifa (Source Serif 4), texto en Roboto y barra superior con la marca. Basado en el estilo «base» de eXeLearning (Ignacio Gros, CC BY-SA 4.0). Colores y contrastes revisados para WCAG 2.2 AA.
+
+Iconos de iDevice: Material Symbols de Google (https://fonts.google.com/icons), recoloreados, bajo la licencia Apache 2.0 (https://www.apache.org/licenses/LICENSE-2.0.html). Iconos de navegación (img/icons.png) del estilo «base» de eXeLearning, basados en Material Icons (Apache 2.0).
+
+Tipografías: Source Serif 4 (Frank Grießhammer, Adobe) y Roboto (Christian Robertson, Google), ambas bajo la SIL Open Font License 1.1 (https://openfontlicense.org). Textos completos en fonts/OFL-SourceSerif4.txt y fonts/OFL-Roboto.txt.
+
+Insignias de Creative Commons (img/licenses.gif): marcas de Creative Commons (https://creativecommons.org/policies/), usadas solo para identificar la licencia del contenido. No están cubiertas por la licencia de este estilo.
+
+LOGOTIPO INSTITUCIONAL — TODOS LOS DERECHOS RESERVADOS, NO CUBIERTO POR LA LICENCIA DE ESTE ESTILO. Los ficheros img/logo-nebrija.svg, img/logo-nebrija-blanco.svg e img/favicon.png reproducen la identidad corporativa de la Universidad Nebrija, que es su titular. Se incluyen solo para identificar a la institución en materiales docentes elaborados para ella. Quien reutilice este estilo para materiales ajenos a la Universidad Nebrija debe retirarlos.</description>
+    <downloadable>1</downloadable>
+</theme>

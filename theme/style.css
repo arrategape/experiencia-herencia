@@ -1,0 +1,1223 @@
+/*!
+ * Estilo «Universidad Nebrija» para eXeLearning 4
+ * ------------------------------------------------
+ * Autoría: Charo Fernández (@yalocin) · Georamium
+ * Basado en el estilo «base» de eXeLearning (Ignacio Gros, CC BY-SA 4.0).
+ * Licencia del estilo: Creative Commons BY-SA 4.0.
+ * El logotipo y el favicon de la Universidad Nebrija NO están cubiertos por
+ * esta licencia: ver config.xml.
+ *
+ * Tipografía: Source Serif 4 (titulares) y Roboto (texto).
+ *
+ * Paleta (manual de identidad de Nebrija y nebrija.com)
+ *   Rojo Nebrija ......... #B22334  (texto/enlaces: 6,6:1 sobre blanco)
+ *   Rojo oscuro (hover) .. #980327
+ *   Granate .............. #65121F  (Pantone 7421 C)
+ *   Grafito .............. #2A2A2A  (texto de titulares)
+ *   Negro texto .......... #191919
+ *   Gris texto ........... #595959
+ *   Gris línea ........... #E4E4E4
+ *   Gris fondo ........... #F5F5F5
+ *   Rosa muy claro ....... #F8EEF0  (fondos de destacados)
+ */
+
+/* ============ Tipografías ============ */
+@font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/roboto-latin-400-normal.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Roboto";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/roboto-latin-400-italic.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 500;
+    font-display: swap;
+    src: url(fonts/roboto-latin-500-normal.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Roboto";
+    font-style: normal;
+    font-weight: 700;
+    font-display: swap;
+    src: url(fonts/roboto-latin-700-normal.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Roboto";
+    font-style: italic;
+    font-weight: 700;
+    font-display: swap;
+    src: url(fonts/roboto-latin-700-italic.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/source-serif-4-latin-400-normal.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: italic;
+    font-weight: 400;
+    font-display: swap;
+    src: url(fonts/source-serif-4-latin-400-italic.woff2) format("woff2");
+}
+@font-face {
+    font-family: "Source Serif 4";
+    font-style: normal;
+    font-weight: 600;
+    font-display: swap;
+    src: url(fonts/source-serif-4-latin-600-normal.woff2) format("woff2");
+}
+
+/* ============ Variables ============ */
+:root,
+.exe-content,
+body#tinymce {
+    --neb-rojo: #B22334;
+    --neb-rojo-osc: #980327;
+    --neb-granate: #65121F;
+    --neb-grafito: #2A2A2A;
+    --neb-negro: #191919;
+    --neb-gris-txt: #595959;
+    --neb-gris-linea: #E4E4E4;
+    --neb-gris-fondo: #F5F5F5;
+    --neb-rosa: #F8EEF0;
+    --neb-serif: "Source Serif 4", "Source Serif Pro", Georgia, "Times New Roman", serif;
+    --neb-sans: "Roboto", "Helvetica Neue", Arial, sans-serif;
+}
+
+.exe-content {
+    /* Iconos generales (Material Symbols) y selector de iconos */
+    --exe-icon-color: #B22334;
+    /* Anillo de foco de los efectos (pestañas, acordeón, paginación) */
+    --exe-fx-focus-color: #191919;
+}
+
+/* ============ Base ============ */
+body.exe-export {
+    padding: 1em 0;
+}
+
+body.exe-web-site {
+    padding: 0;
+}
+
+.exe-content,
+body.exe-export,
+body#tinymce {
+    font-family: var(--neb-sans);
+    color: var(--neb-negro);
+    line-height: 1.65;
+}
+
+.exe-content {
+    background-color: #fff;
+}
+
+.js .exe-export .exe-content {
+    min-height: 100vh;
+}
+
+.js .in-iframe .exe-content {
+    min-height: 0;
+}
+
+#node-content-container.exe-content #node-content {
+    padding-top: 20px;
+    padding-bottom: 20px;
+    max-width: 1180px;
+    margin: 0 auto;
+    display: block;
+}
+
+/* ============ Enlaces ============ */
+.exe-content a {
+    color: var(--neb-rojo);
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+.exe-content a:hover,
+.exe-content a:focus {
+    color: var(--neb-rojo-osc);
+    text-decoration-thickness: 2px;
+}
+
+/* ============ Titulares del contenido ============ */
+.exe-content h2,
+.exe-content h3,
+body#tinymce h2,
+body#tinymce h3 {
+    font-family: var(--neb-serif);
+    font-weight: 600;
+    color: var(--neb-grafito);
+    line-height: 1.2;
+    margin: 1.4em 0 .5em;
+}
+
+.exe-content .box-content h2,
+body#tinymce h2 {
+    font-size: 1.5rem;
+}
+
+.exe-content .box-content h3,
+body#tinymce h3 {
+    font-size: 1.25rem;
+    color: var(--neb-rojo);
+}
+
+.exe-content .box-content h4,
+body#tinymce h4 {
+    font-family: var(--neb-sans);
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: .12em;
+    text-transform: uppercase;
+    color: var(--neb-rojo);
+    margin: 1.4em 0 .5em;
+}
+
+.exe-content .box-content > :first-child,
+.exe-content .exe-text-template > :first-child,
+.exe-content .exe-text-activity > div > :first-child {
+    margin-top: 0;
+}
+
+.exe-content .exe-text-template > :last-child,
+.exe-content .exe-text-activity > div > :last-child,
+.exe-content .exe-text-activity > div > blockquote:nth-last-child(2):has(+ .clearfix) {
+    margin-bottom: 0;
+}
+
+.exe-content strong,
+.exe-content b {
+    font-weight: 700;
+    color: var(--neb-grafito);
+}
+
+/* Destacados */
+.exe-content blockquote,
+body#tinymce blockquote {
+    margin: 1.5em 0;
+    padding: 1em 1.4em;
+    border-left: 4px solid var(--neb-rojo);
+    background: var(--neb-rosa);
+    font-family: var(--neb-serif);
+    font-size: 1.12rem;
+    line-height: 1.5;
+    color: var(--neb-grafito);
+    border-radius: 0 4px 4px 0;
+}
+
+.exe-content blockquote p:last-child {
+    margin-bottom: 0;
+}
+
+.exe-content hr {
+    border: 0;
+    height: 1px;
+    background: var(--neb-gris-linea);
+    margin: 2em 0;
+    opacity: 1;
+}
+
+.exe-content mark {
+    background: #F3D7DB;
+    color: inherit;
+    padding: 0 .15em;
+}
+
+.exe-content ul li::marker {
+    color: var(--neb-rojo);
+}
+
+.exe-content ol li::marker {
+    color: var(--neb-rojo);
+    font-weight: 700;
+}
+
+/* ============ Tablas ============ */
+.exe-content table {
+    border-collapse: collapse;
+    width: 100%;
+    margin: 1.2em 0 1.6em;
+    font-size: .95rem;
+    background: #fff;
+}
+
+.exe-content table caption {
+    caption-side: top;
+    font-family: var(--neb-serif);
+    font-size: 1.15rem;
+    color: var(--neb-grafito);
+    padding: 0 0 .4em;
+}
+
+.exe-content table th,
+.exe-content table td {
+    border: 0;
+    border-bottom: 1px solid var(--neb-gris-linea);
+    padding: .65em .9em;
+    vertical-align: top;
+    text-align: left;
+}
+
+.exe-content table thead th,
+.exe-content table:not(:has(thead)) > tbody:first-child > tr:first-child > th {
+    background: var(--neb-grafito);
+    color: #fff;
+    font-weight: 500;
+    border-bottom: 3px solid var(--neb-rojo);
+}
+
+/* Tablas de dos columnas sin encabezado (| | |): se oculta la fila vacía */
+.exe-content table thead:not(:has(th:not(:empty))) {
+    display: none;
+}
+
+.exe-content table tbody th {
+    background: var(--neb-gris-fondo);
+    color: var(--neb-grafito);
+    font-weight: 700;
+}
+
+.exe-content table tbody tr:nth-child(even) td {
+    background: #FAFAFA;
+}
+
+.exe-content table thead th a,
+.exe-content table:not(:has(thead)) > tbody:first-child > tr:first-child > th a {
+    color: #fff;
+}
+
+/* ============ Cabecera del proyecto y de la página ============ */
+.exe-content .package-title {
+    font-family: var(--neb-sans);
+    font-size: .8rem;
+    font-weight: 500;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+    color: var(--neb-rojo);
+    margin: 0 0 .5em;
+    line-height: 1.4;
+}
+
+.package-subtitle {
+    display: block;
+    font-size: .95rem;
+    color: var(--neb-gris-txt);
+    margin: -.3em 0 .6em;
+}
+
+.exe-content .page-title {
+    font-family: var(--neb-serif);
+    font-weight: 600;
+    font-size: 2.4rem;
+    line-height: 1.15;
+    color: var(--neb-grafito);
+    text-align: left;
+    margin: .1em 0 .2em;
+}
+
+.exe-content .page-header .page-title::after,
+.exe-single-page .package-node > header .page-title::after {
+    content: "";
+    display: block;
+    width: 56px;
+    height: 3px;
+    background: var(--neb-rojo);
+    margin-top: .35em;
+}
+
+.exe-single-page .package-header .package-title {
+    font-size: .85rem;
+    margin-bottom: 2em;
+}
+
+.exe-single-page .package-node {
+    margin-bottom: 3.5em;
+}
+
+.exe-single-page main.page > section {
+    min-height: 4em;
+}
+
+/* Marca en exportaciones sin barra superior (SCORM, IMS, ePub, página única) */
+body.exe-export:not(.exe-web-site) .package-header {
+    padding-top: 64px;
+    background: url(img/logo-nebrija.svg) no-repeat left top;
+    background-size: auto 44px;
+    border-bottom: 3px solid var(--neb-rojo);
+    margin-bottom: 1.2em;
+}
+
+/* ============ Barra superior con la marca (sitio web) ============ */
+.exe-web-site .exe-content::before {
+    content: "";
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 68px;
+    background: #fff url(img/logo-nebrija.svg) no-repeat 118px center;
+    background-size: auto 42px;
+    border-bottom: 3px solid var(--neb-rojo);
+    box-shadow: 0 2px 10px rgba(0, 0, 0, .06);
+    z-index: 900;
+}
+
+.in-iframe.exe-web-site .exe-content::before {
+    position: absolute;
+}
+
+/* ============ Bloques (iDevices) ============ */
+.exe-content .box {
+    margin: 20px 0;
+    border: none;
+    background: transparent;
+}
+
+.exe-web-site .exe-content .box {
+    margin: 2.4em 0;
+}
+
+.exe-content .box-head {
+    border-bottom: 0;
+}
+
+.exe-content .box header {
+    min-height: 52px;
+}
+
+.exe-content .box-title,
+.exe-content .box-head .box-title {
+    font-family: var(--neb-serif);
+    font-weight: 600;
+    font-size: 1.95rem;
+    line-height: 1.2;
+    letter-spacing: -.005em;
+    color: var(--neb-grafito);
+}
+
+/* Título de bloque en el editor de eXeLearning: el editor le impone 16 px
+   con un selector muy fuerte, así que aquí se fuerza el tamaño. */
+#node-content-container.exe-content .box .box-head .content-editable-title .box-title,
+#node-content-container.exe-content .box .box-head h3.box-title,
+#node-content-container.exe-content .box .box-head h1.box-title,
+#node-content-container.exe-content .box .box-head .box-title {
+    font-family: var(--neb-serif) !important;
+    font-weight: 600 !important;
+    font-size: 1.75rem !important;
+    line-height: 1.2 !important;
+    color: var(--neb-grafito);
+}
+
+.exe-content .box-head .box-icon {
+    color: var(--exe-icon-color);
+}
+
+.exe-content .box-head .exe-icon {
+    float: left;
+}
+
+/* Editor de eXeLearning */
+#node-content-container .box-content {
+    background: #fff;
+    border: 1px solid var(--neb-gris-linea);
+    border-top: 3px solid var(--neb-rojo);
+    padding: 12px;
+    border-radius: 2px 2px 4px 4px;
+}
+
+article.box.idevice-element-in-content[mode="export"] .idevice_node {
+    background: none;
+}
+
+#node-content-container.exe-content .box.hidden-idevices {
+    border-style: solid;
+}
+
+#node-content-container.exe-content .box-head .exe-icon {
+    width: 56px;
+    height: 56px;
+    font-size: 40px;
+}
+
+#node-content-container.exe-content .box-head .exe-icon img {
+    height: 44px;
+}
+
+/* Exportación */
+.exe-export .box {
+    position: relative;
+}
+
+.exe-export .box-icon img {
+    display: block;
+    float: left;
+    margin-right: 14px;
+    width: 46px;
+    height: auto;
+}
+
+.exe-export .box-icon .exe-material-icon {
+    display: block;
+    float: left;
+    margin-right: 14px;
+    width: 46px;
+    height: 46px;
+    background-color: currentColor;
+    -webkit-mask-image: var(--exe-material-icon-url);
+    mask-image: var(--exe-material-icon-url);
+    -webkit-mask-repeat: no-repeat;
+    mask-repeat: no-repeat;
+    -webkit-mask-position: center;
+    mask-position: center;
+    -webkit-mask-size: contain;
+    mask-size: contain;
+    transform: scale(1.2);
+}
+
+.exe-export .box-title {
+    padding-top: 2px;
+    margin-bottom: .4em;
+    padding-right: 48px;
+    overflow: hidden; /* el título no pasa por debajo del icono */
+}
+
+.exe-export .box .box-content {
+    background: #fff;
+    border: 1px solid var(--neb-gris-linea);
+    border-top: 3px solid var(--neb-rojo);
+    padding: 24px 28px;
+    border-radius: 2px 2px 6px 6px;
+    box-shadow: 0 1px 3px rgba(25, 25, 25, .05);
+    overflow: auto;
+}
+
+.exe-export .box.no-header .box-content {
+    background: none;
+    border: none;
+    box-shadow: none;
+    padding: 12px 0;
+}
+
+.exe-export .box.minimized .box-head {
+    border-bottom: 1px solid var(--neb-gris-linea);
+}
+
+.exe-export .box.no-header.minimized .box-head {
+    border-color: #fff;
+}
+
+/* Botón de plegar/desplegar */
+.exe-export .box-toggle {
+    width: 40px;
+    height: 40px;
+    background: url(img/icons.png) no-repeat -200px 0;
+    background-size: auto 40px;
+    border-radius: 50%;
+    border: 0;
+    position: absolute;
+    top: 0;
+    right: 0;
+    opacity: .55;
+}
+
+.exe-export .box-head:hover .box-toggle,
+.exe-export .box-toggle:focus {
+    opacity: 1;
+}
+
+.exe-export .no-header .box-toggle {
+    top: -10px;
+}
+
+.exe-export .minimized .box-toggle {
+    background-position: -160px 0;
+}
+
+/* ============ Maquetación del sitio web ============ */
+.exe-web-site .page-content,
+#exe-client-search,
+.exe-web-site main > header,
+.exe-web-site #siteFooterContent,
+.exe-export .exe-content {
+    max-width: 1180px;
+    padding: 0 20px;
+    margin: 0 auto;
+}
+
+.exe-web-site .exe-content {
+    max-width: none;
+    padding: 0;
+}
+
+.exe-export main {
+    padding-top: 1.5em;
+}
+
+.exe-web-site main.page {
+    padding-top: 108px;
+    padding-left: 340px;
+    padding-right: 40px;
+}
+
+body.siteNav-off main.page,
+body.siteNav-off #siteFooter {
+    padding-left: 40px;
+}
+
+/* ============ Menú lateral ============ */
+#siteNav {
+    float: left;
+    background: var(--neb-gris-fondo);
+    width: 300px;
+    padding: 96px 14px 24px 14px;
+    font-size: .95rem;
+}
+
+.exe-web-site .exe-content {
+    box-shadow:
+        inset 300px 0 0 0 #F5F5F5,
+        inset 301px 0 0 0 #E4E4E4;
+}
+
+html.js .in-iframe.exe-web-site::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 301px;
+    height: 100%;
+    background: #F5F5F5;
+    box-shadow: inset -1px 0 0 0 #E4E4E4;
+    pointer-events: none;
+    z-index: -1;
+}
+
+body.siteNav-off::after {
+    display: none;
+}
+
+#siteNav .other-section {
+    display: none;
+}
+
+#sidebar-nav.fixed {
+    position: fixed;
+}
+
+body.siteNav-off #siteNav {
+    display: none;
+}
+
+body.siteNav-off .exe-content {
+    box-shadow: none;
+}
+
+#siteNav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+#siteNav ul ul {
+    margin-top: 2px;
+}
+
+#siteNav li {
+    margin: 0 0 2px 0;
+    padding: 0;
+    list-style: none;
+}
+
+#siteNav a {
+    color: var(--neb-grafito);
+    display: block;
+    padding: 9px 14px 9px 16px;
+    border-left: 3px solid transparent;
+    border-radius: 0 4px 4px 0;
+    max-width: 272px;
+    line-height: 1.35;
+    text-decoration: none;
+    transition: background-color .3s ease, border-color .3s ease;
+}
+
+#siteNav a:hover {
+    background: #EBEBEB;
+    text-decoration: none;
+}
+
+#siteNav a.active {
+    background: #fff;
+    color: var(--neb-rojo);
+    font-weight: 500;
+    border-left-color: var(--neb-rojo);
+}
+
+#siteNav a.highlighted-link {
+    color: var(--neb-rojo-osc);
+    background: #EDEDED;
+}
+
+#siteNav a.highlighted-link:hover,
+#siteNav a.highlighted-link:focus {
+    background: #fff;
+}
+
+#siteNav ul ul a {
+    padding-left: 32px;
+    font-size: .95em;
+}
+
+#siteNav ul ul ul a {
+    padding-left: 48px;
+    font-size: .93em;
+}
+
+#siteNav ul ul ul ul a {
+    padding-left: 64px;
+}
+
+/* ============ Botones de navegación y conmutadores ============ */
+.nav-buttons .nav-button,
+button.toggler {
+    position: fixed;
+    top: 14px;
+    left: 16px;
+    display: block;
+    width: 40px;
+    height: 40px;
+    background: var(--neb-rojo) url(img/icons.png) no-repeat 0 0;
+    background-size: auto 40px;
+    border-radius: 50%;
+    z-index: 999;
+    border: 0;
+    transition: background-color .3s ease;
+}
+
+.nav-buttons span.nav-button {
+    cursor: not-allowed;
+    background-color: #C9C9C9;
+}
+
+.nav-buttons .nav-button-left {
+    background-position: -80px 0;
+    left: auto;
+    right: 64px;
+}
+
+.nav-buttons .nav-button-right {
+    background-position: -120px 0;
+    left: auto;
+    right: 16px;
+}
+
+button#siteNavToggler {
+    left: 16px;
+}
+
+button#searchBarToggler {
+    left: 64px;
+    background-position: -40px 0;
+}
+
+.nav-buttons a:hover,
+.nav-buttons a:focus,
+button.toggler:hover,
+button.toggler:focus {
+    background-color: var(--neb-rojo-osc);
+}
+
+.nav-buttons .nav-button span,
+.box-toggle span,
+#exe-client-search-reset span,
+#packageLicense .license-label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+/* ============ Buscador ============ */
+#exe-client-search {
+    display: none;
+    margin-bottom: 30px;
+}
+
+#exe-client-search-text {
+    max-width: 80%;
+    max-width: calc(100% - 90px);
+    display: inline;
+}
+
+#exe-client-search-submit {
+    text-indent: -999em;
+    background: var(--neb-rojo) url(img/icons.png) no-repeat -41px -1px;
+    background-size: auto 40px;
+    width: 38px;
+    height: 38px;
+    border: none;
+    border-radius: 4px;
+}
+
+#exe-client-search-submit:hover,
+#exe-client-search-submit:focus {
+    background-color: var(--neb-rojo-osc);
+}
+
+#exe-client-search-reset.visible {
+    background: url(img/icons.png) no-repeat -242px -1px;
+    background-size: auto 40px;
+    width: 38px;
+    height: 38px;
+    display: inline-block;
+    vertical-align: middle;
+    position: relative;
+    top: -3px;
+    left: -5px;
+    opacity: .6;
+    border-radius: 4px;
+}
+
+#exe-client-search-reset:hover,
+#exe-client-search-reset:focus {
+    opacity: 1;
+}
+
+#exe-client-search-results-list ul,
+#exe-client-search-results-list li {
+    margin: 2em 0;
+    padding: 0;
+    list-style: none;
+}
+
+#exe-client-search-results-list li {
+    margin: 0 0 1em 0;
+}
+
+#exe-client-search-results-list p {
+    margin-top: 2em;
+}
+
+/* ============ Contador de páginas y modo docente ============ */
+.page-counter {
+    display: inline;
+    float: right;
+    margin: 0 0 .5em 20px;
+    font-size: .85rem;
+    color: var(--neb-gris-txt);
+}
+
+.page-counter .page-counter-sep {
+    margin: 0 .1em;
+}
+
+.exe-web-site .page-counter {
+    position: fixed;
+    top: 24px;
+    right: 118px;
+    margin: 0;
+    z-index: 950;
+    padding: 0 8px;
+    text-align: left;
+}
+
+.page-counter strong {
+    font-weight: 500;
+    color: var(--neb-grafito);
+}
+
+#teacher-mode-toggler-wrapper {
+    float: right;
+    margin: 0 0 0 1em;
+}
+
+#teacher-mode-toggler.form-check-input {
+    font-size: .9em;
+    margin-right: .6em;
+}
+
+#teacher-mode-toggler.form-check-input:checked {
+    background-color: var(--neb-rojo);
+    border-color: var(--neb-rojo);
+}
+
+label[for="teacher-mode-toggler"] {
+    font-size: .9em;
+    color: var(--neb-gris-txt);
+    position: relative;
+    top: -.2em;
+}
+
+/* ============ Botones de las actividades ============ */
+.exe-content .iDevice_buttons input,
+.exe-content .iDevice_buttons button,
+.exe-content .btn-primary {
+    background: var(--neb-rojo);
+    color: #fff;
+    border: 1px solid var(--neb-rojo);
+    padding: 6px 16px;
+    border-radius: 3px;
+    font-weight: 500;
+    transition: background-color .3s ease;
+}
+
+.exe-content .iDevice_buttons input:hover,
+.exe-content .iDevice_buttons input:focus,
+.exe-content .iDevice_buttons button:hover,
+.exe-content .iDevice_buttons button:focus,
+.exe-content .btn-primary:hover,
+.exe-content .btn-primary:focus {
+    background: var(--neb-rojo-osc);
+    border-color: var(--neb-rojo-osc);
+    color: #fff;
+}
+
+/* ============ Efectos (pestañas, acordeón, paginación) ============ */
+.exe-content .fx-tabs a,
+.exe-content .fx-pagination a {
+    color: var(--neb-rojo);
+}
+
+.exe-content .fx-tabs a:hover,
+.exe-content .fx-tabs a:focus {
+    color: var(--neb-rojo-osc);
+}
+
+.exe-content .fx-tabs .fx-current a {
+    color: var(--neb-grafito);
+    box-shadow: inset 0 3px 0 0 var(--neb-rojo);
+}
+
+.exe-content .fx-pagination .fx-current a {
+    background: var(--neb-rojo);
+    color: #fff;
+}
+
+.exe-content .exe-accordion .fx-accordion-title {
+    background-color: var(--neb-grafito);
+    color: #fff;
+}
+
+.exe-content .exe-accordion .fx-accordion-title.active,
+.exe-content .exe-accordion .fx-accordion-title:hover {
+    background-color: var(--neb-rojo);
+}
+
+/* ============ Pie: licencia y marca ============ */
+#siteFooter {
+    margin-bottom: 0;
+    color: var(--neb-gris-txt);
+    font-size: .9rem;
+}
+
+.exe-web-site #siteFooter {
+    padding: 28px 40px 28px 340px;
+    margin-top: 2em;
+    border-top: 1px solid var(--neb-gris-linea);
+    background: #fff url(img/logo-nebrija.svg) no-repeat right 40px center;
+    background-size: auto 34px;
+}
+
+.exe-web-site #siteFooterContent {
+    padding-right: 140px;
+}
+
+#packageLicense {
+    text-align: left;
+    font-size: .9em;
+    color: var(--neb-gris-txt);
+    line-height: 1em;
+    margin: 1em 0;
+    border: 1px solid transparent;
+    border-radius: 2px;
+}
+
+#packageLicense p {
+    margin: 0;
+}
+
+#packageLicense a {
+    color: var(--neb-gris-txt);
+    text-transform: capitalize;
+    display: inline-block;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    max-width: 100%;
+    overflow: hidden;
+    line-height: 15px;
+    text-decoration: none;
+}
+
+#packageLicense a:hover,
+#packageLicense a:focus {
+    text-decoration: underline;
+    color: var(--neb-rojo);
+}
+
+#packageLicense.propietary {
+    position: absolute;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    height: 0;
+}
+
+#packageLicense.cc {
+    padding: 0 20px 0 90px;
+    background: url(img/licenses.gif) no-repeat 0 0;
+}
+
+#packageLicense.cc-by-sa {
+    background-position: 0 -100px;
+}
+
+#packageLicense.cc-by-nd {
+    background-position: 0 -200px;
+}
+
+#packageLicense.cc-by-nc {
+    background-position: 0 -300px;
+}
+
+#packageLicense.cc-by-nc-sa {
+    background-position: 0 -400px;
+}
+
+#packageLicense.cc-by-nc-nd {
+    background-position: 0 -500px;
+}
+
+#packageLicense.cc-0 {
+    background-position: 0 -600px;
+}
+
+#siteUserFooter {
+    font-size: .9em;
+}
+
+/* ============ Foco visible ============ */
+.exe-content a:focus-visible,
+#siteNav a:focus-visible,
+#packageLicense a:focus-visible,
+.nav-buttons .nav-button:focus-visible,
+button.toggler:focus-visible,
+.exe-export .box-toggle:focus-visible,
+#exe-client-search-submit:focus-visible,
+#exe-client-search-reset:focus-visible,
+.exe-content .iDevice_buttons input:focus-visible,
+.exe-content .iDevice_buttons button:focus-visible {
+    outline: 2px solid var(--neb-negro, #191919);
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    #siteNav a,
+    .nav-buttons .nav-button,
+    button.toggler,
+    .exe-content .iDevice_buttons input,
+    .exe-content .iDevice_buttons button {
+        transition: none;
+    }
+}
+
+/* ============ Adaptación a pantallas ============ */
+@media (max-width: 991.98px) {
+    .exe-content .page-title {
+        font-size: 2.1rem;
+    }
+
+    .exe-content .box-title,
+    .exe-content .box-head .box-title {
+        font-size: 1.75rem;
+    }
+}
+
+@media (max-width: 767.98px) {
+    #siteNav {
+        width: 251px;
+    }
+
+    .exe-web-site .exe-content {
+        box-shadow:
+            inset 251px 0 0 0 #F5F5F5,
+            inset 252px 0 0 0 #E4E4E4;
+    }
+
+    html.js .in-iframe.exe-web-site::after {
+        width: 252px;
+    }
+
+    #siteNav a {
+        max-width: 230px;
+    }
+
+    .exe-web-site main.page {
+        padding-left: 275px;
+        padding-right: 20px;
+    }
+
+    .exe-web-site #siteFooter {
+        padding-left: 275px;
+        padding-right: 20px;
+        background-image: none;
+    }
+
+    .exe-web-site #siteFooterContent {
+        padding-right: 0;
+    }
+
+    .exe-web-site .page-counter {
+        display: none;
+    }
+}
+
+@media (max-width: 575.98px) {
+    .exe-web-site .exe-content::before {
+        position: absolute;
+        height: 60px;
+        background-position: 112px center;
+        background-size: auto 30px;
+    }
+
+    #siteNav {
+        width: 100%;
+        float: none;
+        padding: 80px 10px 20px 10px;
+    }
+
+    .exe-web-site .exe-content {
+        box-shadow: none;
+    }
+
+    body.exe-web-site::after {
+        display: none;
+    }
+
+    body.exe-web-site main.page {
+        padding-top: 2em;
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .exe-web-site.siteNav-off main.page {
+        padding-top: 88px;
+    }
+
+    body.exe-web-site #siteFooter {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .nav-buttons .nav-button,
+    button.toggler {
+        position: absolute;
+        top: 10px;
+    }
+
+    #siteNav a {
+        max-width: 100%;
+    }
+
+    #sidebar-nav.fixed {
+        position: relative;
+    }
+
+    .exe-content .page-title {
+        font-size: 1.8rem;
+    }
+
+    .exe-content .box-title,
+    .exe-content .box-head .box-title {
+        font-size: 1.5rem;
+    }
+
+    .exe-export .box-icon img {
+        width: 38px;
+    }
+
+    .exe-content .box-content h2 {
+        font-size: 1.3rem;
+    }
+
+    .exe-content .box-content h3 {
+        font-size: 1.15rem;
+    }
+
+    .exe-export .box .box-content {
+        padding: 18px 16px;
+    }
+}
+
+/* ============ Impresión ============ */
+@media print {
+    html body.exe-export {
+        background: #fff;
+    }
+
+    .exe-content {
+        color: #000;
+    }
+
+    @page {
+        margin: 1.5cm;
+    }
+
+    .exe-web-site .exe-content::before {
+        display: none;
+    }
+
+    #packageLicense.cc {
+        background: none;
+        padding-left: 0;
+    }
+
+    .exe-export .box-toggle {
+        display: none;
+    }
+
+    .exe-export .box .box-content {
+        box-shadow: none;
+    }
+
+    .exe-content table thead th,
+    .exe-content table:not(:has(thead)) > tbody:first-child > tr:first-child > th {
+        color: #000;
+        background: #fff;
+    }
+
+    .exe-web-site #siteNav,
+    .exe-web-site .nav-buttons,
+    .exe-web-site button.toggler,
+    .exe-web-site .page-counter {
+        display: none;
+    }
+
+    .exe-web-site #siteFooter,
+    .exe-web-site main.page {
+        padding-left: 0;
+        padding-right: 0;
+        background-image: none;
+    }
+
+    .exe-web-site main.page {
+        padding-top: 1em;
+    }
+}
